@@ -7,7 +7,7 @@ from pathlib import Path
 from xml.dom import minidom
 from html import escape
 
-SOURCE_URL = "https://ovida.com/api./properties/available.json"
+SOURCE_URL = "https://ovida.com/api/properties/available.json"
 OUTPUT_FILE = "feed.xml"
 
 # Ovida JSON ophalen
